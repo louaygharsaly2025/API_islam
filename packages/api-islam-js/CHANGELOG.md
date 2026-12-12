@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0
+
+- Added `WarshMushafService` (`api.warshMushaf`) for **Al-Shazly Warsh Mushaf Dataset (v2.0.0)**:
+  - `getInfo()`, `getPages(offset, limit)`, `getPage(pageNumber)`, `getPageAyahs(pageNumber)` (606 pages: 0–605).
+  - `getSurahs()`, `getSurah(surahNumber, includeAyahs)`, `getAyah(surahNumber, ayahNumber)`, `getThumun(pageNumber)`.
+  - Preserves full academic attribution to Al-Shazly Warsh Mushaf Dataset — v2.0.0 Release.
+
 ## 1.2.1
 
 - Updated README and documentation with complete Tafsir and Reciters examples.

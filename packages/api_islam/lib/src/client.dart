@@ -8,6 +8,7 @@ import 'services/azkar_service.dart';
 import 'services/media_service.dart';
 import 'services/tools_service.dart';
 import 'services/tafsir_service.dart';
+import 'services/warsh_mushaf_service.dart';
 
 /// The central API_ISLAM Client for Flutter and Dart.
 class ApiIslam {
@@ -38,6 +39,9 @@ class ApiIslam {
 
   /// Quran Tafsir & Exegesis service.
   late final TafsirService tafsir;
+
+  /// Al-Shazly Warsh Mushaf Dataset (v2.0.0) service (606 pages, ayah masks, SVG paths).
+  late final WarshMushafService warshMushaf;
 
   /// Creates an [ApiIslam] instance with optional [baseUrl], [timeout], and [headers].
   ApiIslam({
@@ -74,6 +78,7 @@ class ApiIslam {
     media = MediaService(config: config, client: _client);
     tools = ToolsService(config: config, client: _client);
     tafsir = TafsirService(config: config, client: _client);
+    warshMushaf = WarshMushafService(config: config, client: _client);
   }
 
 

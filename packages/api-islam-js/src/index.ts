@@ -9,6 +9,7 @@ export * from './services/azkar';
 export * from './services/media';
 export * from './services/tools';
 export * from './services/tafsir';
+export * from './services/warshMushaf';
 
 import { ApiIslam } from './client';
 export default ApiIslam;

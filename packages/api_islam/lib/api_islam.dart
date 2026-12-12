@@ -13,3 +13,4 @@ export 'src/services/azkar_service.dart';
 export 'src/services/media_service.dart';
 export 'src/services/tools_service.dart';
 export 'src/services/tafsir_service.dart';
+export 'src/services/warsh_mushaf_service.dart';
