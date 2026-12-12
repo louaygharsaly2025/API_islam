@@ -1,4 +1,4 @@
-# 🌿 API_ISLAM (v5.0 Ultimate Islamic Data & Application Engine)
+# 🌿 API_ISLAM (v5.1 Ultimate Islamic Data & Application Engine)
 
 [![CI/CD Pipeline](https://github.com/louaygharsaly2025/API_islam/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/louaygharsaly2025/API_islam/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
@@ -20,6 +20,7 @@ The most comprehensive, high-performance, open-source Islamic REST API, Multilin
 > * **موسوعة الحديث الشريف (الكتب الستة)** و **ترجمات القرآن بـ 97 لغة**: تم جمعها وتنسيقها بواسطة المطور **Haseeb Arshad** ([haseebarshad17/quran-hadith-json](https://github.com/haseebarshad17/quran-hadith-json) | [islamapi.vercel.app](https://islamapi.vercel.app/)).
 > * **واجهة الفتح ويب (AlFath – Muslim Daily)**: تم تطويرها بالكامل بواسطة **Fatkhur Rahman** ([fatkhurrhn](https://github.com/fatkhurrhn) | [alfathh.vercel.app](https://alfathh.vercel.app/)).
 > * **المصحف الشريف والروايات الـ 9**: صادرة عن **مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة** ([qurancomplex.gov.sa](https://qurancomplex.gov.sa/)).
+> * **مصحف الشاذلي برواية ورش (الجزائر — v2.0.0)**: بيانات أقنعة وإحداثيات الآيات والصفحات من حزمة **`Al-Shazly Warsh Mushaf Dataset — v2.0.0 Release`** (انظر [`data/warsh_mushaf/README.md`](data/warsh_mushaf/README.md)).
 > * **ترجمات القرآن الأكاديمية**: مشاريع **Tanzil Project** ([tanzil.net](http://tanzil.net)) و **QuranEnc** ([quranenc.com](https://quranenc.com)).
 >
 > 📖 للمطالعة الكاملة لبيانات الترخيص والمؤلفين وشروط الاستخدام: **[`docs/SOURCES_AND_ATTRIBUTIONS.md`](docs/SOURCES_AND_ATTRIBUTIONS.md)**.
@@ -36,6 +37,12 @@ Official packages are published and maintained for rapid integration into web an
 | **Node.js / JS / TS** | [`api-islam`](packages/api-islam-js) | `npm install api-islam` | [![npm package](https://img.shields.io/npm/v/api-islam.svg?logo=npm&color=CB3837)](https://www.npmjs.com/package/api-islam)<br>[npmjs.com/package/api-islam](https://www.npmjs.com/package/api-islam) |
 
 ---
+
+## 🚀 ما الجديد في الإصدار v5.1 (What's New in v5.1)
+
+* **📐 مصحف الشاذلي برواية ورش — الطبعة الجزائرية (`Al-Shazly Warsh Mushaf Dataset v2.0.0`)**:
+  * دمج كامل في مجلد مستقل [`data/warsh_mushaf/`](data/warsh_mushaf) مع توثيق الأمانة العلمية في [`data/warsh_mushaf/README.md`](data/warsh_mushaf/README.md).
+  * راوتر مخصص [`/api/v1/warsh-mushaf`](app/routers/warsh_mushaf.py) يوفر إحداثيات الصفحات الـ **606** (`0`–`605`)، أقنعة الآيات الـ **6,236**، مسارات SVG، عناوين السور، البسملات، وعلامات الثمن.
 
 ## 🚀 ما الجديد في الإصدار v5.0 (What's New in v5.0)
 
@@ -94,6 +101,7 @@ API_islam/
 │   ├── quran/metadata.json     # 114 Surahs, 30 Juz, 14 Sajdah verses, and translation sources
 │   ├── quran_kfgqpc/           # 9 King Fahd Complex Qira'at editions
 │   ├── mushaf/                 # 604 high-res Mushaf pages
+│   ├── warsh_mushaf/           # Al-Shazly Warsh Mushaf Dataset v2.0.0 (606 pages, masks, mapping + README)
 │   └── adhkar/, duas/, ...     # Adhkar, Duas, Radios, Tafsir, Tajweed rules
 ├── schemas/                    # Formal JSON Schemas for validation
 ├── tests/                      # 52 Automated Unit & Integration Tests (Pytest - 100% pass)
@@ -133,6 +141,18 @@ API_islam/
 | `GET` | `/api/v1/quran/translations/languages` | قائمة الـ 97 لغة ترجمة المتوفرة مع بيانات المترجمين |
 | `GET` | `/api/v1/quran/translations/{lang}/surah/{id}` | ترجمة سورة كاملة إلى أي لغة من الـ 97 لغة |
 | `GET` | `/api/v1/quran/translations/{lang}/ayah/{s_id}/{a_id}` | ترجمة آية مفردة إلى اللغة المختارة |
+
+### 3. مصحف الشاذلي برواية ورش — v2.0.0 (`/api/v1/warsh-mushaf`)
+| الطريقة | Endpoint | الوصف |
+| :--- | :--- | :--- |
+| `GET` | `/api/v1/warsh-mushaf/info` | معلومات الحزمة والإحصائيات والأمانة العلمية |
+| `GET` | `/api/v1/warsh-mushaf/pages?offset=0&limit=20` | قائمة ملخصات الصفحات (0–605) |
+| `GET` | `/api/v1/warsh-mushaf/page/{page_number}` | التخطيط الكامل وأقنعة الآيات لصفحة (0–605) |
+| `GET` | `/api/v1/warsh-mushaf/page/{page_number}/ayahs` | أقنعة الآيات فقط في الصفحة المحددة |
+| `GET` | `/api/v1/warsh-mushaf/surahs` | فهرس السور الـ 114 ونطاق صفحاتها |
+| `GET` | `/api/v1/warsh-mushaf/surah/{surah_number}` | خريطة سورة محددة وآياتها |
+| `GET` | `/api/v1/warsh-mushaf/ayah/{surah_number}/{ayah_number}` | إحداثيات ومضلعات ومسار SVG لآية محددة |
+| `GET` | `/api/v1/warsh-mushaf/thumun` | علامات الثمن المكتشفة في المصحف |
 
 ---
 

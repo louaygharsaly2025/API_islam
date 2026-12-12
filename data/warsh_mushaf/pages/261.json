@@ -1,0 +1,1321 @@
+{
+  "page_number": 261,
+  "dimensions": {
+    "width": 1488,
+    "height": 2207
+  },
+  "content_bounds": {
+    "x_min": 46,
+    "y_min": 46,
+    "x_max": 1442,
+    "y_max": 2161,
+    "normalized": {
+      "x_min": 0.0309,
+      "y_min": 0.0208,
+      "x_max": 0.9691,
+      "y_max": 0.9792
+    }
+  },
+  "lines_count": 15,
+  "ayahs_count": 15,
+  "thumun_count": 0,
+  "thumun_markers": [],
+  "markers_count": 15,
+  "headers_count": 1,
+  "headers": [
+    {
+      "start_line": 0,
+      "end_line": 1,
+      "y_top": 56,
+      "y_bottom": 328,
+      "x_left": 61,
+      "x_right": 1427,
+      "score": 0.665,
+      "line_coverage_pct": 100.0,
+      "has_basmala": true,
+      "basmala_line": 3
+    }
+  ],
+  "basmalas_count": 1,
+  "basmalas": [
+    {
+      "line": 3,
+      "y_top": 328,
+      "y_bottom": 469,
+      "x_left": 46,
+      "x_right": 1442,
+      "y_top_norm": 0.1486,
+      "y_bottom_norm": 0.2125,
+      "x_left_norm": 0.0309,
+      "x_right_norm": 0.9691,
+      "pixel_rect": [
+        46,
+        328,
+        1442,
+        469
+      ],
+      "svg_path": "M 46 328 L 1442 328 L 1442 469 L 46 469 Z",
+      "normalized_svg_path": "M 0.0309 0.1486 L 0.9691 0.1486 L 0.9691 0.2125 L 0.0309 0.2125 Z",
+      "surah_header_lines": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ayahs": [
+    {
+      "ayah_index": 1,
+      "start_line": 4,
+      "end_line": 4,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "31.877%"
+      ],
+      "segments": [
+        {
+          "line": 4,
+          "start_pct": 100.0,
+          "end_pct": 31.877,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.3293,
+          "y_top_norm": 0.2125,
+          "y_bottom_norm": 0.2764,
+          "pixel_rect": [
+            490,
+            469,
+            1442,
+            610
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            490,
+            469
+          ],
+          [
+            1442,
+            469
+          ],
+          [
+            1442,
+            610
+          ],
+          [
+            490,
+            610
+          ]
+        ]
+      ],
+      "svg_path": "M 490 469 L 1442 469 L 1442 610 L 490 610 Z",
+      "normalized_svg_path": "M 0.3293 0.2125 L 0.9691 0.2125 L 0.9691 0.2764 L 0.3293 0.2764 Z",
+      "marker": {
+        "cx": 526,
+        "cy": 542,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.3535,
+        "cy_norm": 0.2456,
+        "line": 4,
+        "score": 0.8755,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 2,
+      "start_line": 4,
+      "end_line": 5,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "31.877%",
+        "67.120%"
+      ],
+      "segments": [
+        {
+          "line": 4,
+          "start_pct": 31.877,
+          "end_pct": 0.0,
+          "x_right_norm": 0.3293,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.2125,
+          "y_bottom_norm": 0.2764,
+          "pixel_rect": [
+            46,
+            469,
+            490,
+            610
+          ]
+        },
+        {
+          "line": 5,
+          "start_pct": 100.0,
+          "end_pct": 67.12,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.6606,
+          "y_top_norm": 0.2764,
+          "y_bottom_norm": 0.3403,
+          "pixel_rect": [
+            983,
+            610,
+            1442,
+            751
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            469
+          ],
+          [
+            490,
+            469
+          ],
+          [
+            490,
+            610
+          ],
+          [
+            46,
+            610
+          ]
+        ],
+        [
+          [
+            983,
+            610
+          ],
+          [
+            1442,
+            610
+          ],
+          [
+            1442,
+            751
+          ],
+          [
+            983,
+            751
+          ]
+        ]
+      ],
+      "svg_path": "M 46 469 L 490 469 L 490 610 L 46 610 Z M 983 610 L 1442 610 L 1442 751 L 983 751 Z",
+      "normalized_svg_path": "M 0.0309 0.2125 L 0.3293 0.2125 L 0.3293 0.2764 L 0.0309 0.2764 Z M 0.6606 0.2764 L 0.9691 0.2764 L 0.9691 0.3403 L 0.6606 0.3403 Z",
+      "marker": {
+        "cx": 1018,
+        "cy": 673,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.6841,
+        "cy_norm": 0.3049,
+        "line": 5,
+        "score": 0.8381,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 3,
+      "start_line": 5,
+      "end_line": 6,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "67.120%",
+        "66.762%"
+      ],
+      "segments": [
+        {
+          "line": 5,
+          "start_pct": 67.12,
+          "end_pct": 0.0,
+          "x_right_norm": 0.6606,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.2764,
+          "y_bottom_norm": 0.3403,
+          "pixel_rect": [
+            46,
+            610,
+            983,
+            751
+          ]
+        },
+        {
+          "line": 6,
+          "start_pct": 100.0,
+          "end_pct": 66.762,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.6573,
+          "y_top_norm": 0.3403,
+          "y_bottom_norm": 0.4042,
+          "pixel_rect": [
+            978,
+            751,
+            1442,
+            892
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            610
+          ],
+          [
+            983,
+            610
+          ],
+          [
+            983,
+            751
+          ],
+          [
+            46,
+            751
+          ]
+        ],
+        [
+          [
+            978,
+            751
+          ],
+          [
+            1442,
+            751
+          ],
+          [
+            1442,
+            892
+          ],
+          [
+            978,
+            892
+          ]
+        ]
+      ],
+      "svg_path": "M 46 610 L 983 610 L 983 751 L 46 751 Z M 978 751 L 1442 751 L 1442 892 L 978 892 Z",
+      "normalized_svg_path": "M 0.0309 0.2764 L 0.6606 0.2764 L 0.6606 0.3403 L 0.0309 0.3403 Z M 0.6573 0.3403 L 0.9691 0.3403 L 0.9691 0.4042 L 0.6573 0.4042 Z",
+      "marker": {
+        "cx": 1013,
+        "cy": 818,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.6808,
+        "cy_norm": 0.3706,
+        "line": 6,
+        "score": 0.8161,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 4,
+      "start_line": 6,
+      "end_line": 7,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "66.762%",
+        "81.232%"
+      ],
+      "segments": [
+        {
+          "line": 6,
+          "start_pct": 66.762,
+          "end_pct": 0.0,
+          "x_right_norm": 0.6573,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.3403,
+          "y_bottom_norm": 0.4042,
+          "pixel_rect": [
+            46,
+            751,
+            978,
+            892
+          ]
+        },
+        {
+          "line": 7,
+          "start_pct": 100.0,
+          "end_pct": 81.232,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.793,
+          "y_top_norm": 0.4042,
+          "y_bottom_norm": 0.4681,
+          "pixel_rect": [
+            1180,
+            892,
+            1442,
+            1033
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            751
+          ],
+          [
+            978,
+            751
+          ],
+          [
+            978,
+            892
+          ],
+          [
+            46,
+            892
+          ]
+        ],
+        [
+          [
+            1180,
+            892
+          ],
+          [
+            1442,
+            892
+          ],
+          [
+            1442,
+            1033
+          ],
+          [
+            1180,
+            1033
+          ]
+        ]
+      ],
+      "svg_path": "M 46 751 L 978 751 L 978 892 L 46 892 Z M 1180 892 L 1442 892 L 1442 1033 L 1180 1033 Z",
+      "normalized_svg_path": "M 0.0309 0.3403 L 0.6573 0.3403 L 0.6573 0.4042 L 0.0309 0.4042 Z M 0.7930 0.4042 L 0.9691 0.4042 L 0.9691 0.4681 L 0.7930 0.4681 Z",
+      "marker": {
+        "cx": 1215,
+        "cy": 961,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.8165,
+        "cy_norm": 0.4354,
+        "line": 7,
+        "score": 0.8557,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 5,
+      "start_line": 7,
+      "end_line": 7,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        [
+          "81.232%",
+          "10.100%"
+        ]
+      ],
+      "segments": [
+        {
+          "line": 7,
+          "start_pct": 81.232,
+          "end_pct": 10.1,
+          "x_right_norm": 0.793,
+          "x_left_norm": 0.1257,
+          "y_top_norm": 0.4042,
+          "y_bottom_norm": 0.4681,
+          "pixel_rect": [
+            187,
+            892,
+            1180,
+            1033
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            187,
+            892
+          ],
+          [
+            1180,
+            892
+          ],
+          [
+            1180,
+            1033
+          ],
+          [
+            187,
+            1033
+          ]
+        ]
+      ],
+      "svg_path": "M 187 892 L 1180 892 L 1180 1033 L 187 1033 Z",
+      "normalized_svg_path": "M 0.1257 0.4042 L 0.7930 0.4042 L 0.7930 0.4681 L 0.1257 0.4681 Z",
+      "marker": {
+        "cx": 222,
+        "cy": 961,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.1492,
+        "cy_norm": 0.4354,
+        "line": 7,
+        "score": 0.8673,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 6,
+      "start_line": 7,
+      "end_line": 8,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "10.100%",
+        "24.570%"
+      ],
+      "segments": [
+        {
+          "line": 7,
+          "start_pct": 10.1,
+          "end_pct": 0.0,
+          "x_right_norm": 0.1257,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.4042,
+          "y_bottom_norm": 0.4681,
+          "pixel_rect": [
+            46,
+            892,
+            187,
+            1033
+          ]
+        },
+        {
+          "line": 8,
+          "start_pct": 100.0,
+          "end_pct": 24.57,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.2614,
+          "y_top_norm": 0.4681,
+          "y_bottom_norm": 0.5319,
+          "pixel_rect": [
+            389,
+            1033,
+            1442,
+            1174
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            892
+          ],
+          [
+            187,
+            892
+          ],
+          [
+            187,
+            1033
+          ],
+          [
+            46,
+            1033
+          ]
+        ],
+        [
+          [
+            389,
+            1033
+          ],
+          [
+            1442,
+            1033
+          ],
+          [
+            1442,
+            1174
+          ],
+          [
+            389,
+            1174
+          ]
+        ]
+      ],
+      "svg_path": "M 46 892 L 187 892 L 187 1033 L 46 1033 Z M 389 1033 L 1442 1033 L 1442 1174 L 389 1174 Z",
+      "normalized_svg_path": "M 0.0309 0.4042 L 0.1257 0.4042 L 0.1257 0.4681 L 0.0309 0.4681 Z M 0.2614 0.4681 L 0.9691 0.4681 L 0.9691 0.5319 L 0.2614 0.5319 Z",
+      "marker": {
+        "cx": 424,
+        "cy": 1101,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.2849,
+        "cy_norm": 0.4989,
+        "line": 8,
+        "score": 0.8228,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 7,
+      "start_line": 8,
+      "end_line": 9,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "24.570%",
+        "37.894%"
+      ],
+      "segments": [
+        {
+          "line": 8,
+          "start_pct": 24.57,
+          "end_pct": 0.0,
+          "x_right_norm": 0.2614,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.4681,
+          "y_bottom_norm": 0.5319,
+          "pixel_rect": [
+            46,
+            1033,
+            389,
+            1174
+          ]
+        },
+        {
+          "line": 9,
+          "start_pct": 100.0,
+          "end_pct": 37.894,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.3864,
+          "y_top_norm": 0.5319,
+          "y_bottom_norm": 0.5958,
+          "pixel_rect": [
+            575,
+            1174,
+            1442,
+            1315
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            1033
+          ],
+          [
+            389,
+            1033
+          ],
+          [
+            389,
+            1174
+          ],
+          [
+            46,
+            1174
+          ]
+        ],
+        [
+          [
+            575,
+            1174
+          ],
+          [
+            1442,
+            1174
+          ],
+          [
+            1442,
+            1315
+          ],
+          [
+            575,
+            1315
+          ]
+        ]
+      ],
+      "svg_path": "M 46 1033 L 389 1033 L 389 1174 L 46 1174 Z M 575 1174 L 1442 1174 L 1442 1315 L 575 1315 Z",
+      "normalized_svg_path": "M 0.0309 0.4681 L 0.2614 0.4681 L 0.2614 0.5319 L 0.0309 0.5319 Z M 0.3864 0.5319 L 0.9691 0.5319 L 0.9691 0.5958 L 0.3864 0.5958 Z",
+      "marker": {
+        "cx": 610,
+        "cy": 1243,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.4099,
+        "cy_norm": 0.5632,
+        "line": 9,
+        "score": 0.8761,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 8,
+      "start_line": 9,
+      "end_line": 10,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "37.894%",
+        "45.057%"
+      ],
+      "segments": [
+        {
+          "line": 9,
+          "start_pct": 37.894,
+          "end_pct": 0.0,
+          "x_right_norm": 0.3864,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.5319,
+          "y_bottom_norm": 0.5958,
+          "pixel_rect": [
+            46,
+            1174,
+            575,
+            1315
+          ]
+        },
+        {
+          "line": 10,
+          "start_pct": 100.0,
+          "end_pct": 45.057,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.4536,
+          "y_top_norm": 0.5958,
+          "y_bottom_norm": 0.6597,
+          "pixel_rect": [
+            675,
+            1315,
+            1442,
+            1456
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            1174
+          ],
+          [
+            575,
+            1174
+          ],
+          [
+            575,
+            1315
+          ],
+          [
+            46,
+            1315
+          ]
+        ],
+        [
+          [
+            675,
+            1315
+          ],
+          [
+            1442,
+            1315
+          ],
+          [
+            1442,
+            1456
+          ],
+          [
+            675,
+            1456
+          ]
+        ]
+      ],
+      "svg_path": "M 46 1174 L 575 1174 L 575 1315 L 46 1315 Z M 675 1315 L 1442 1315 L 1442 1456 L 675 1456 Z",
+      "normalized_svg_path": "M 0.0309 0.5319 L 0.3864 0.5319 L 0.3864 0.5958 L 0.0309 0.5958 Z M 0.4536 0.5958 L 0.9691 0.5958 L 0.9691 0.6597 L 0.4536 0.6597 Z",
+      "marker": {
+        "cx": 710,
+        "cy": 1386,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.4772,
+        "cy_norm": 0.628,
+        "line": 10,
+        "score": 0.8647,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 9,
+      "start_line": 10,
+      "end_line": 11,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "45.057%",
+        "71.418%"
+      ],
+      "segments": [
+        {
+          "line": 10,
+          "start_pct": 45.057,
+          "end_pct": 0.0,
+          "x_right_norm": 0.4536,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.5958,
+          "y_bottom_norm": 0.6597,
+          "pixel_rect": [
+            46,
+            1315,
+            675,
+            1456
+          ]
+        },
+        {
+          "line": 11,
+          "start_pct": 100.0,
+          "end_pct": 71.418,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.7009,
+          "y_top_norm": 0.6597,
+          "y_bottom_norm": 0.7236,
+          "pixel_rect": [
+            1043,
+            1456,
+            1442,
+            1597
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            1315
+          ],
+          [
+            675,
+            1315
+          ],
+          [
+            675,
+            1456
+          ],
+          [
+            46,
+            1456
+          ]
+        ],
+        [
+          [
+            1043,
+            1456
+          ],
+          [
+            1442,
+            1456
+          ],
+          [
+            1442,
+            1597
+          ],
+          [
+            1043,
+            1597
+          ]
+        ]
+      ],
+      "svg_path": "M 46 1315 L 675 1315 L 675 1456 L 46 1456 Z M 1043 1456 L 1442 1456 L 1442 1597 L 1043 1597 Z",
+      "normalized_svg_path": "M 0.0309 0.5958 L 0.4536 0.5958 L 0.4536 0.6597 L 0.0309 0.6597 Z M 0.7009 0.6597 L 0.9691 0.6597 L 0.9691 0.7236 L 0.7009 0.7236 Z",
+      "marker": {
+        "cx": 1078,
+        "cy": 1527,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.7245,
+        "cy_norm": 0.6919,
+        "line": 11,
+        "score": 0.8328,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 10,
+      "start_line": 11,
+      "end_line": 11,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "71.418%"
+      ],
+      "segments": [
+        {
+          "line": 11,
+          "start_pct": 71.418,
+          "end_pct": 0.0,
+          "x_right_norm": 0.7009,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.6597,
+          "y_bottom_norm": 0.7236,
+          "pixel_rect": [
+            46,
+            1456,
+            1043,
+            1597
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            1456
+          ],
+          [
+            1043,
+            1456
+          ],
+          [
+            1043,
+            1597
+          ],
+          [
+            46,
+            1597
+          ]
+        ]
+      ],
+      "svg_path": "M 46 1456 L 1043 1456 L 1043 1597 L 46 1597 Z",
+      "normalized_svg_path": "M 0.0309 0.6597 L 0.7009 0.6597 L 0.7009 0.7236 L 0.0309 0.7236 Z",
+      "marker": {
+        "cx": 101,
+        "cy": 1524,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.0679,
+        "cy_norm": 0.6905,
+        "line": 11,
+        "score": 0.8566,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 11,
+      "start_line": 12,
+      "end_line": 12,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "15.974%"
+      ],
+      "segments": [
+        {
+          "line": 12,
+          "start_pct": 100.0,
+          "end_pct": 15.974,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.1808,
+          "y_top_norm": 0.7236,
+          "y_bottom_norm": 0.7875,
+          "pixel_rect": [
+            269,
+            1597,
+            1442,
+            1738
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            269,
+            1597
+          ],
+          [
+            1442,
+            1597
+          ],
+          [
+            1442,
+            1738
+          ],
+          [
+            269,
+            1738
+          ]
+        ]
+      ],
+      "svg_path": "M 269 1597 L 1442 1597 L 1442 1738 L 269 1738 Z",
+      "normalized_svg_path": "M 0.1808 0.7236 L 0.9691 0.7236 L 0.9691 0.7875 L 0.1808 0.7875 Z",
+      "marker": {
+        "cx": 304,
+        "cy": 1666,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.2043,
+        "cy_norm": 0.7549,
+        "line": 12,
+        "score": 0.8463,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 12,
+      "start_line": 12,
+      "end_line": 13,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "15.974%",
+        "50.143%"
+      ],
+      "segments": [
+        {
+          "line": 12,
+          "start_pct": 15.974,
+          "end_pct": 0.0,
+          "x_right_norm": 0.1808,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.7236,
+          "y_bottom_norm": 0.7875,
+          "pixel_rect": [
+            46,
+            1597,
+            269,
+            1738
+          ]
+        },
+        {
+          "line": 13,
+          "start_pct": 100.0,
+          "end_pct": 50.143,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.5013,
+          "y_top_norm": 0.7875,
+          "y_bottom_norm": 0.8514,
+          "pixel_rect": [
+            746,
+            1738,
+            1442,
+            1879
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            1597
+          ],
+          [
+            269,
+            1597
+          ],
+          [
+            269,
+            1738
+          ],
+          [
+            46,
+            1738
+          ]
+        ],
+        [
+          [
+            746,
+            1738
+          ],
+          [
+            1442,
+            1738
+          ],
+          [
+            1442,
+            1879
+          ],
+          [
+            746,
+            1879
+          ]
+        ]
+      ],
+      "svg_path": "M 46 1597 L 269 1597 L 269 1738 L 46 1738 Z M 746 1738 L 1442 1738 L 1442 1879 L 746 1879 Z",
+      "normalized_svg_path": "M 0.0309 0.7236 L 0.1808 0.7236 L 0.1808 0.7875 L 0.0309 0.7875 Z M 0.5013 0.7875 L 0.9691 0.7875 L 0.9691 0.8514 L 0.5013 0.8514 Z",
+      "marker": {
+        "cx": 781,
+        "cy": 1805,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.5249,
+        "cy_norm": 0.8179,
+        "line": 13,
+        "score": 0.827,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 13,
+      "start_line": 13,
+      "end_line": 14,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "50.143%",
+        "81.160%"
+      ],
+      "segments": [
+        {
+          "line": 13,
+          "start_pct": 50.143,
+          "end_pct": 0.0,
+          "x_right_norm": 0.5013,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.7875,
+          "y_bottom_norm": 0.8514,
+          "pixel_rect": [
+            46,
+            1738,
+            746,
+            1879
+          ]
+        },
+        {
+          "line": 14,
+          "start_pct": 100.0,
+          "end_pct": 81.16,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.7923,
+          "y_top_norm": 0.8514,
+          "y_bottom_norm": 0.9153,
+          "pixel_rect": [
+            1179,
+            1879,
+            1442,
+            2020
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            1738
+          ],
+          [
+            746,
+            1738
+          ],
+          [
+            746,
+            1879
+          ],
+          [
+            46,
+            1879
+          ]
+        ],
+        [
+          [
+            1179,
+            1879
+          ],
+          [
+            1442,
+            1879
+          ],
+          [
+            1442,
+            2020
+          ],
+          [
+            1179,
+            2020
+          ]
+        ]
+      ],
+      "svg_path": "M 46 1738 L 746 1738 L 746 1879 L 46 1879 Z M 1179 1879 L 1442 1879 L 1442 2020 L 1179 2020 Z",
+      "normalized_svg_path": "M 0.0309 0.7875 L 0.5013 0.7875 L 0.5013 0.8514 L 0.0309 0.8514 Z M 0.7923 0.8514 L 0.9691 0.8514 L 0.9691 0.9153 L 0.7923 0.9153 Z",
+      "marker": {
+        "cx": 1214,
+        "cy": 1947,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.8159,
+        "cy_norm": 0.8822,
+        "line": 14,
+        "score": 0.8873,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 14,
+      "start_line": 14,
+      "end_line": 14,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "81.160%"
+      ],
+      "segments": [
+        {
+          "line": 14,
+          "start_pct": 81.16,
+          "end_pct": 0.0,
+          "x_right_norm": 0.7923,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.8514,
+          "y_bottom_norm": 0.9153,
+          "pixel_rect": [
+            46,
+            1879,
+            1179,
+            2020
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            1879
+          ],
+          [
+            1179,
+            1879
+          ],
+          [
+            1179,
+            2020
+          ],
+          [
+            46,
+            2020
+          ]
+        ]
+      ],
+      "svg_path": "M 46 1879 L 1179 1879 L 1179 2020 L 46 2020 Z",
+      "normalized_svg_path": "M 0.0309 0.8514 L 0.7923 0.8514 L 0.7923 0.9153 L 0.0309 0.9153 Z",
+      "marker": {
+        "cx": 101,
+        "cy": 1947,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.0679,
+        "cy_norm": 0.8822,
+        "line": 14,
+        "score": 0.8019,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    },
+    {
+      "ayah_index": 15,
+      "start_line": 15,
+      "end_line": 15,
+      "is_continuation_to_next_page": false,
+      "has_thumun": false,
+      "thumun_marker": null,
+      "compact_polygons": [
+        "f"
+      ],
+      "segments": [
+        {
+          "line": 15,
+          "start_pct": 100.0,
+          "end_pct": 0.0,
+          "x_right_norm": 0.9691,
+          "x_left_norm": 0.0309,
+          "y_top_norm": 0.9153,
+          "y_bottom_norm": 0.9792,
+          "pixel_rect": [
+            46,
+            2020,
+            1442,
+            2161
+          ]
+        }
+      ],
+      "pixel_polygons": [
+        [
+          [
+            46,
+            2020
+          ],
+          [
+            1442,
+            2020
+          ],
+          [
+            1442,
+            2161
+          ],
+          [
+            46,
+            2161
+          ]
+        ]
+      ],
+      "svg_path": "M 46 2020 L 1442 2020 L 1442 2161 L 46 2161 Z",
+      "normalized_svg_path": "M 0.0309 0.9153 L 0.9691 0.9153 L 0.9691 0.9792 L 0.0309 0.9792 Z",
+      "marker": {
+        "cx": 95,
+        "cy": 2083,
+        "w": 71,
+        "h": 72,
+        "cx_norm": 0.0638,
+        "cy_norm": 0.9438,
+        "line": 15,
+        "score": 0.8668,
+        "is_predicted": false,
+        "is_hollow": false,
+        "type": "ayah"
+      }
+    }
+  ]
+}

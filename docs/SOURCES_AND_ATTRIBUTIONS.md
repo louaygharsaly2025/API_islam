@@ -14,6 +14,7 @@ This document serves as the **official attribution and provenance registry** for
 | **ترجمات القرآن بـ 97 لغة** | [quran-hadith-json (edition)](https://github.com/haseebarshad17/quran-hadith-json) | **Haseeb Arshad** & Tanzil / QuranEnc | Open Data | `data/quran/edition/` |
 | **واجهة الفتح ويب (Frontend)** | [alfathh.vercel.app](https://alfathh.vercel.app/) | **Fatkhur Rahman** (`fatkhurrhn`) | MIT / Open Source | `frontend/` |
 | **مصحف وروايات مجمع الملك فهد** | [مجمع الملك فهد لطباعة المصحف الشريف](https://qurancomplex.gov.sa/) | **KFGQPC (Madinah Munawwarah)** | الملكية العامة للأمة الإسلامية | `data/quran_kfgqpc/`, `static/` |
+| **مصحف الشاذلي برواية ورش (الجزائر) — v2.0.0** | `Al-Shazly Warsh Mushaf Dataset — v2.0.0 Release` | مطورو **Al-Shazly Warsh Mushaf Dataset** | Open Dataset (مع وجوب النسبة) | `data/warsh_mushaf/` |
 | **محرك التجويد الملون وقواعده** | [Global Quran / Quran.com API](https://quran.com) | Open Islamic Data | Creative Commons | `data/tajweed/`, `app/routers/tajweed.py` |
 | **الأربعون النووية** | الإمام محيي الدين يحيى بن شرف النووي | الإمام النووي (ت 676 هـ) | وقف لله تعالى (Public Domain) | `data/hadith/nawawi40.json` |
 | **مواقيت الصلاة الفلكية والقبلة** | NOAA Solar Calculations & PrayTimes.org | Astronomical Algorithms (Jean Meeus) | MIT | `app/services/prayer_times.py` |
@@ -102,7 +103,20 @@ This document serves as the **official attribution and provenance registry** for
 
 ---
 
-## 5. ⚖️ شروط الاستخدام والترخيص (License & Usage Terms)
+## 5. 📖 بيانات مصحف الشاذلي برواية ورش (Al-Shazly Warsh Mushaf Dataset — v2.0.0 Release)
+
+تم دمج قاعدة بيانات أقنعة وإحداثيات مصحف الشاذلي برواية ورش عن نافع (الطبعة الجزائرية عالية الدقة) في مجلد مستقل خاص بها (`data/warsh_mushaf/`) مع توثيق كامل في [`data/warsh_mushaf/README.md`](../data/warsh_mushaf/README.md).
+
+* **الحزمة الأصلية**: `Al-Shazly Warsh Mushaf Dataset — v2.0.0 Release`
+* **المحتويات**:
+  * `data/warsh_mushaf/pages/`: 606 ملفات (`000.json` – `605.json`) لإحداثيات الأسطر، المضلعات، مسارات SVG، عناوين السور، البسملات، وعلامات الثمن.
+  * `data/warsh_mushaf/mushaf_ayah_masks.json`: ملف الأقنعة الموحد (الإصدار `2.0.0`).
+  * `data/warsh_mushaf/surah_ayah_mapping.json`: فهرس السور والآيات المربوط بالصفحات (الإصدار `1.6.0`).
+* **الراوتر المخصص**: `app/routers/warsh_mushaf.py` (`/api/v1/warsh-mushaf/*`).
+
+---
+
+## 6. ⚖️ شروط الاستخدام والترخيص (License & Usage Terms)
 
 * كود مشروع **`API_ISLAM`** مطروح تحت رخصة **MIT License**.
 * النصوص القرآنية والأحاديث النبوية الشريفة هي نصوص مقدسة وقفية مخصصة لخدمة المسلمين وكافة البشرية دون احتكار.

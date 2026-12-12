@@ -12,6 +12,7 @@ from app.routers import (
     quran,
     tajweed,
     mushaf,
+    warsh_mushaf,
     tafsir,
     asmaul_husna,
     duas,
@@ -25,9 +26,9 @@ from app.routers import (
 )
 
 app = FastAPI(
-    title="API_ISLAM (v5.0 Ultimate Islamic Engine)",
+    title="API_ISLAM (v5.1 Ultimate Islamic Engine)",
     description="Comprehensive Islamic REST API with 9 authentic Quran Qira'at (King Fahd Complex), 97 Multilingual Quran Translations, Kutub as-Sittah Hadith Encyclopedia (34,100+ Hadiths), Tajweed Annotations, Printed Mushaf 604 High-Res Pages, AlFath Web Portal, Tafsir, Adhkar, Prayer Times, Qibla, and Zakat.",
-    version="5.0.0",
+    version="5.1.0",
     docs_url="/docs",
     redoc_url="/redoc"
 )
@@ -51,6 +52,7 @@ if os.path.exists(STATIC_DIR):
 app.include_router(quran.router)
 app.include_router(tajweed.router)
 app.include_router(mushaf.router)
+app.include_router(warsh_mushaf.router)
 app.include_router(tafsir.router)
 app.include_router(asmaul_husna.router)
 app.include_router(duas.router)
@@ -68,7 +70,7 @@ def health_check():
     return {
         "status": "healthy",
         "service": "API_ISLAM",
-        "version": "5.0.0"
+        "version": "5.1.0"
     }
 
 
@@ -294,7 +296,7 @@ def root():
     </head>
     <body>
         <header>
-            <div class="badge">🚀 v5.0 Ultimate Islamic Engine</div>
+            <div class="badge">🚀 v5.1 Ultimate Islamic Engine</div>
             <h1>API_ISLAM <span>المصحف الشريف</span></h1>
             <p class="lead">محرك وواجهة برمجية متكاملة لبيانات القرآن الكريم برواياته الـ 9 الرسمية (مجمع الملك فهد)، محرك التجويد الملون، صور المصحف 604 صفحة بدقة فائقة، والخدمات الإسلامية.</p>
             <div class="btn-group">
@@ -379,6 +381,13 @@ def root():
                     <a href="/api/v1/mushaf/page/1" class="card-link" target="_blank">بيانات الصفحة 1 &larr;</a>
                 </div>
 
+                <div class="card" style="border-color: rgba(16, 185, 129, 0.4);">
+                    <div class="card-icon">📐</div>
+                    <div class="card-title">مصحف الشاذلي برواية ورش (v2.0.0)</div>
+                    <div class="card-desc">أقنعة وإحداثيات الآيات ومسارات SVG وعلامات الثمن لـ 606 صفحات (الطبعة الجزائرية) مع فهرس السور والآيات.</div>
+                    <a href="/api/v1/warsh-mushaf/info" class="card-link" target="_blank">معلومات الحزمة والبيانات &larr;</a>
+                </div>
+
                 <div class="card">
                     <div class="card-icon">🔍</div>
                     <div class="card-title">البحث المتقدم</div>
@@ -431,7 +440,7 @@ def root():
         </main>
 
         <footer>
-            <p>API_ISLAM v5.0 &bull; مجمع الملك فهد لطباعة المصحف الشريف &bull; تطوير 2026</p>
+            <p>API_ISLAM v5.1 &bull; مجمع الملك فهد لطباعة المصحف الشريف &bull; تطوير 2026</p>
         </footer>
     </body>
     </html>
