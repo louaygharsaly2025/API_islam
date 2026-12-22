@@ -15,6 +15,7 @@ This document serves as the **official attribution and provenance registry** for
 | **واجهة الفتح ويب (Frontend)** | [alfathh.vercel.app](https://alfathh.vercel.app/) | **Fatkhur Rahman** (`fatkhurrhn`) | MIT / Open Source | `frontend/` |
 | **مصحف وروايات مجمع الملك فهد** | [مجمع الملك فهد لطباعة المصحف الشريف](https://qurancomplex.gov.sa/) | **KFGQPC (Madinah Munawwarah)** | الملكية العامة للأمة الإسلامية | `data/quran_kfgqpc/`, `static/` |
 | **مصحف الشاذلي برواية ورش (الجزائر) — v2.0.0** | `Al-Shazly Warsh Mushaf Dataset — v2.0.0 Release` | مطورو **Al-Shazly Warsh Mushaf Dataset** | Open Dataset (مع وجوب النسبة) | `data/warsh_mushaf/` |
+| **مركز واجهات IslamHouse API Hub** (`IslamHouse` · `QuranEnc` · `HadeethEnc`) | [IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub](https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub) | **IslamHouse API Team**, **QuranEnc**, **HadeethEnc** | Open Public API (مع وجوب النسبة وعدم تحريف النصوص) | `app/routers/islamic_hub.py` |
 | **محرك التجويد الملون وقواعده** | [Global Quran / Quran.com API](https://quran.com) | Open Islamic Data | Creative Commons | `data/tajweed/`, `app/routers/tajweed.py` |
 | **الأربعون النووية** | الإمام محيي الدين يحيى بن شرف النووي | الإمام النووي (ت 676 هـ) | وقف لله تعالى (Public Domain) | `data/hadith/nawawi40.json` |
 | **مواقيت الصلاة الفلكية والقبلة** | NOAA Solar Calculations & PrayTimes.org | Astronomical Algorithms (Jean Meeus) | MIT | `app/services/prayer_times.py` |
@@ -116,7 +117,21 @@ This document serves as the **official attribution and provenance registry** for
 
 ---
 
-## 6. ⚖️ شروط الاستخدام والترخيص (License & Usage Terms)
+## 6. 🌐 مركز واجهات IslamHouse API Hub (`IslamHouse` · `QuranEnc` · `HadeethEnc`)
+
+تم دمج نقاط الاتصال الرسمية الموثقة في مستودع [IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub](https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub) عبر راوتر مخصص (`app/routers/islamic_hub.py`) وخدمتي `api.hub` في حزمتي Dart (`api_islam`) و JavaScript/TypeScript (`api-islam`):
+
+* **IslamHouse API v3** (`https://api3.islamhouse.com/v3` | [islamhouse.com](https://islamhouse.com)): كتب، مقالات، فتاوى، صوتيات، ومرئيات بأكثر من **130 لغة**.
+* **QuranEnc API v1** (`https://quranenc.com/api/v1` | [quranenc.com](https://quranenc.com)): ترجمات القرآن الكريم المراجعة والتفاسير والحواشي بأكثر من **70 لغة**.
+* **HadeethEnc API v1** (`https://hadeethenc.com/api/v1` | [hadeethenc.com](https://hadeethenc.com)): الأحاديث النبوية الموثقة مع شروحها المبسطة وتصنيفاتها الموضوعية بأكثر من **60 لغة**.
+
+> **شروط الأمانة العلمية لـ IslamHouse API Hub**:
+> * يجب عرض النصوص الأصلية كما هي **دون تعديل أو تحريف** مع إظهار **مصدرها الرسمي**.
+> * يُمنع تقديم ملخصات أو شروحات مولّدة بالذكاء الاصطناعي على أنها النص الرسمي الصادر عن المصدر.
+
+---
+
+## 7. ⚖️ شروط الاستخدام والترخيص (License & Usage Terms)
 
 * كود مشروع **`API_ISLAM`** مطروح تحت رخصة **MIT License**.
 * النصوص القرآنية والأحاديث النبوية الشريفة هي نصوص مقدسة وقفية مخصصة لخدمة المسلمين وكافة البشرية دون احتكار.

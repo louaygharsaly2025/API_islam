@@ -22,13 +22,14 @@ from app.routers import (
     qibla,
     hijri,
     zakat,
-    radios
+    radios,
+    islamic_hub
 )
 
 app = FastAPI(
-    title="API_ISLAM (v5.1 Ultimate Islamic Engine)",
-    description="Comprehensive Islamic REST API with 9 authentic Quran Qira'at (King Fahd Complex), 97 Multilingual Quran Translations, Kutub as-Sittah Hadith Encyclopedia (34,100+ Hadiths), Tajweed Annotations, Printed Mushaf 604 High-Res Pages, AlFath Web Portal, Tafsir, Adhkar, Prayer Times, Qibla, and Zakat.",
-    version="5.1.0",
+    title="API_ISLAM (v5.2 Ultimate Islamic Engine)",
+    description="Comprehensive Islamic REST API with 9 authentic Quran Qira'at (King Fahd Complex), 97 Multilingual Quran Translations, Kutub as-Sittah Hadith Encyclopedia (34,100+ Hadiths), IslamHouse API Hub (IslamHouse · QuranEnc · HadeethEnc), Tajweed Annotations, Printed Mushaf 604 High-Res Pages, AlFath Web Portal, Tafsir, Adhkar, Prayer Times, Qibla, and Zakat.",
+    version="5.2.0",
     docs_url="/docs",
     redoc_url="/redoc"
 )
@@ -63,6 +64,7 @@ app.include_router(qibla.router)
 app.include_router(hijri.router)
 app.include_router(zakat.router)
 app.include_router(radios.router)
+app.include_router(islamic_hub.router)
 
 
 @app.get("/health", tags=["General"])
@@ -70,7 +72,7 @@ def health_check():
     return {
         "status": "healthy",
         "service": "API_ISLAM",
-        "version": "5.1.0"
+        "version": "5.2.0"
     }
 
 
@@ -296,7 +298,7 @@ def root():
     </head>
     <body>
         <header>
-            <div class="badge">🚀 v5.1 Ultimate Islamic Engine</div>
+            <div class="badge">🚀 v5.2 Ultimate Islamic Engine</div>
             <h1>API_ISLAM <span>المصحف الشريف</span></h1>
             <p class="lead">محرك وواجهة برمجية متكاملة لبيانات القرآن الكريم برواياته الـ 9 الرسمية (مجمع الملك فهد)، محرك التجويد الملون، صور المصحف 604 صفحة بدقة فائقة، والخدمات الإسلامية.</p>
             <div class="btn-group">
@@ -440,7 +442,7 @@ def root():
         </main>
 
         <footer>
-            <p>API_ISLAM v5.1 &bull; مجمع الملك فهد لطباعة المصحف الشريف &bull; تطوير 2026</p>
+            <p>API_ISLAM v5.2 &bull; مجمع الملك فهد لطباعة المصحف الشريف &bull; تطوير 2026</p>
         </footer>
     </body>
     </html>

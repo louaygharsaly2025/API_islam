@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.4.0
+
+- Added `IslamicHubService` (`api.hub`) integrating **IslamHouse API Hub** (`IslamHouse API v3` · `QuranEnc API v1` · `HadeethEnc API v1`):
+  - Hub metadata & attribution: `getInfo()`.
+  - QuranEnc: `getQuranEncTranslations()`, `getQuranEncSurah()`, `getQuranEncAyah()`.
+  - HadeethEnc: `getHadeethEncLanguages()`, `getHadeethEncCategories()`, `getHadeethEncRootCategories()`, `getHadeethEncHadeeths()`, `getHadeethEncHadeeth()`.
+  - IslamHouse v3: `getIslamHouseItems()`, `getIslamHouseItem()`, `getIslamHouseCategories()`.
+- Updated `README.md` with full **Scientific Integrity & Sources Attribution** table and content integrity terms for IslamHouse, QuranEnc, HadeethEnc, KFGQPC, Haseeb Arshad, Al-Shazly Warsh Mushaf Dataset, and Tanzil Project.
+
 ## 1.3.0
 
 - Added `WarshMushafService` (`api.warshMushaf`) for **Al-Shazly Warsh Mushaf Dataset (v2.0.0)**:

@@ -26,6 +26,7 @@ Works seamlessly in **Node.js, Browser, Next.js, React, Vue, Svelte, Angular, Re
 - 💰 **Zakat Calculator**: Instant Nisab and Zakat calculation on Cash, Gold, Silver, and Trade goods.
 - 📻 **Live Islamic Radios**: Global Quran and Islamic radio streams.
 - 🖼️ **Mushaf Page Images**: High-resolution Mushaf page images (1–604) with CDN fallback.
+- 🌐 **IslamHouse API Hub Integration**: Direct unified access to **IslamHouse API v3** (130+ languages library), **QuranEnc API v1** (70+ languages reviewed Quran translations), and **HadeethEnc API v1** (60+ languages verified Hadiths with explanations).
 
 
 ---
@@ -138,6 +139,50 @@ const frenchSurah = await api.quran.getTranslationSurah('French', 1);
 // Get single Ayah translation
 const englishAyah = await api.quran.getTranslationAyah('English', 1, 1);
 ```
+
+### 🌐 IslamHouse API Hub (`api.hub`)
+```typescript
+// Hub metadata & attribution notice
+const info = await api.hub.getInfo();
+
+// QuranEnc: reviewed translations & footnotes
+const quranEncSurah = await api.hub.getQuranEncSurah('english_saheeh', 1);
+const quranEncAyah = await api.hub.getQuranEncAyah('english_saheeh', 2, 255);
+
+// HadeethEnc: verified Hadiths, categories & explanations
+const categories = await api.hub.getHadeethEncCategories('en');
+const hadeeth = await api.hub.getHadeethEncHadeeth('1234', 'en');
+
+// IslamHouse v3: books, articles, fatwas, audio & video
+const books = await api.hub.getIslamHouseItems({
+  itemType: 'books',
+  slang: 'ar',
+  lang: 'en',
+  limit: 10,
+});
+```
+
+---
+
+## 🙏 Scientific Integrity & Sources Attribution (الأمانة العلمية والمصادر)
+
+Out of full respect for **academic and scientific integrity** and open-source licensing, this SDK does **not** claim ownership of the underlying Islamic datasets or upstream APIs. All integrated content belongs strictly to its original authors, scholars, and official platforms:
+
+| Component / Dataset | Original Source | Maintainer / Author |
+| :--- | :--- | :--- |
+| **IslamHouse API Hub** (`api.hub`) | [IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub](https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub) | **IslamHouse API Team** |
+| **IslamHouse Library (130+ languages)** | [islamhouse.com](https://islamhouse.com) (`api3.islamhouse.com/v3`) | **IslamHouse** |
+| **QuranEnc Translations (70+ languages)** | [quranenc.com](https://quranenc.com) (`quranenc.com/api/v1`) | **QuranEnc (Encyclopedia of the Noble Quran)** |
+| **HadeethEnc Hadiths (60+ languages)** | [hadeethenc.com](https://hadeethenc.com) (`hadeethenc.com/api/v1`) | **HadeethEnc (Encyclopedia of Translated Prophetic Hadiths)** |
+| **Kutub as-Sittah Hadith & 97 Quran Translations** | [haseebarshad17/quran-hadith-json](https://github.com/haseebarshad17/quran-hadith-json) | **Haseeb Arshad** (`haseebarshad17`) |
+| **Holy Quran Text & 9 Qira'at Fonts** | [qurancomplex.gov.sa](https://qurancomplex.gov.sa/) | **King Fahd Glorious Quran Printing Complex (KFGQPC)** |
+| **Al-Shazly Warsh Mushaf Dataset (v2.0.0)** | Al-Shazly Warsh (Algeria Edition) | **Al-Shazly Warsh Mushaf Dataset** authors |
+| **Additional Quran Translations** | [tanzil.net](http://tanzil.net) | **Tanzil Project** |
+
+> **Content Integrity Terms (IslamHouse API Hub):**
+> - Applications consuming content from IslamHouse, QuranEnc, or HadeethEnc must display original texts **unchanged** with clear **source attribution**.
+> - Do **not** present AI-generated summaries, translations, or explanations as the official source text.
+> - See the full attribution registry in [`docs/SOURCES_AND_ATTRIBUTIONS.md`](https://github.com/louaygharsaly2025/API_islam/blob/main/docs/SOURCES_AND_ATTRIBUTIONS.md).
 
 
 ---

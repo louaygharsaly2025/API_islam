@@ -1,4 +1,4 @@
-# 🌿 API_ISLAM (v5.1 Ultimate Islamic Data & Application Engine)
+# 🌿 API_ISLAM (v5.2 Ultimate Islamic Data & Application Engine)
 
 [![CI/CD Pipeline](https://github.com/louaygharsaly2025/API_islam/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/louaygharsaly2025/API_islam/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
@@ -21,6 +21,7 @@ The most comprehensive, high-performance, open-source Islamic REST API, Multilin
 > * **واجهة الفتح ويب (AlFath – Muslim Daily)**: تم تطويرها بالكامل بواسطة **Fatkhur Rahman** ([fatkhurrhn](https://github.com/fatkhurrhn) | [alfathh.vercel.app](https://alfathh.vercel.app/)).
 > * **المصحف الشريف والروايات الـ 9**: صادرة عن **مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة** ([qurancomplex.gov.sa](https://qurancomplex.gov.sa/)).
 > * **مصحف الشاذلي برواية ورش (الجزائر — v2.0.0)**: بيانات أقنعة وإحداثيات الآيات والصفحات من حزمة **`Al-Shazly Warsh Mushaf Dataset — v2.0.0 Release`** (انظر [`data/warsh_mushaf/README.md`](data/warsh_mushaf/README.md)).
+> * **مركز واجهات IslamHouse API Hub**: تكامل مباشر مع منصات **IslamHouse** ([islamhouse.com](https://islamhouse.com)) و **QuranEnc** ([quranenc.com](https://quranenc.com)) و **HadeethEnc** ([hadeethenc.com](https://hadeethenc.com)) وفق توثيق [IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub](https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub).
 > * **ترجمات القرآن الأكاديمية**: مشاريع **Tanzil Project** ([tanzil.net](http://tanzil.net)) و **QuranEnc** ([quranenc.com](https://quranenc.com)).
 >
 > 📖 للمطالعة الكاملة لبيانات الترخيص والمؤلفين وشروط الاستخدام: **[`docs/SOURCES_AND_ATTRIBUTIONS.md`](docs/SOURCES_AND_ATTRIBUTIONS.md)**.
@@ -37,6 +38,12 @@ Official packages are published and maintained for rapid integration into web an
 | **Node.js / JS / TS** | [`api-islam`](packages/api-islam-js) | `npm install api-islam` | [![npm package](https://img.shields.io/npm/v/api-islam.svg?logo=npm&color=CB3837)](https://www.npmjs.com/package/api-islam)<br>[npmjs.com/package/api-islam](https://www.npmjs.com/package/api-islam) |
 
 ---
+
+## 🚀 ما الجديد في الإصدار v5.2 (What's New in v5.2)
+
+* **🌐 مركز واجهات IslamHouse API Hub (`/api/v1/hub`)**:
+  * تكامل مباشر مع **IslamHouse API v3** (+130 لغة)، **QuranEnc API v1** (+70 لغة)، و **HadeethEnc API v1** (+60 لغة).
+  * تحديث حزمتي Dart (`api_islam` v1.4.0) و JavaScript/TypeScript (`api-islam` v1.4.0) بخدمة `api.hub` وجدول الأمانة العلمية الكامل في `README.md`.
 
 ## 🚀 ما الجديد في الإصدار v5.1 (What's New in v5.1)
 
@@ -153,6 +160,21 @@ API_islam/
 | `GET` | `/api/v1/warsh-mushaf/surah/{surah_number}` | خريطة سورة محددة وآياتها |
 | `GET` | `/api/v1/warsh-mushaf/ayah/{surah_number}/{ayah_number}` | إحداثيات ومضلعات ومسار SVG لآية محددة |
 | `GET` | `/api/v1/warsh-mushaf/thumun` | علامات الثمن المكتشفة في المصحف |
+
+### 4. مركز واجهات IslamHouse API Hub (`/api/v1/hub`)
+| الطريقة | Endpoint | الوصف |
+| :--- | :--- | :--- |
+| `GET` | `/api/v1/hub/info` | معلومات المركز والمنصات الثلاث وإشعار الأمانة العلمية |
+| `GET` | `/api/v1/hub/quranenc/translations` | قائمة ترجمات القرآن المعتمدة من QuranEnc |
+| `GET` | `/api/v1/hub/quranenc/surah/{key}/{sura}` | ترجمة سورة كاملة من QuranEnc |
+| `GET` | `/api/v1/hub/quranenc/ayah/{key}/{sura}/{aya}` | ترجمة آية مفردة مع الحواشي من QuranEnc |
+| `GET` | `/api/v1/hub/hadeethenc/languages` | اللغات المدعومة في HadeethEnc |
+| `GET` | `/api/v1/hub/hadeethenc/categories` | تصنيفات الأحاديث في HadeethEnc |
+| `GET` | `/api/v1/hub/hadeethenc/hadeeths` | قائمة الأحاديث ضمن تصنيف معين |
+| `GET` | `/api/v1/hub/hadeethenc/hadeeth/{id}` | تفاصيل حديث نبوي موثق وشرحه من HadeethEnc |
+| `GET` | `/api/v1/hub/islamhouse/items` | محتوى مكتبة IslamHouse (كتب، مقالات، فتاوى، صوتيات، مرئيات) |
+| `GET` | `/api/v1/hub/islamhouse/item/{id}` | تفاصيل عنصر محدد ومرفقاته من IslamHouse |
+| `GET` | `/api/v1/hub/islamhouse/categories` | شجرة التصنيفات من IslamHouse |
 
 ---
 

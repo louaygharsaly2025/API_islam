@@ -8,6 +8,7 @@ import { MediaService } from './services/media';
 import { ToolsService } from './services/tools';
 import { TafsirService } from './services/tafsir';
 import { WarshMushafService } from './services/warshMushaf';
+import { IslamicHubService } from './services/islamicHub';
 
 /**
  * The Main API_ISLAM Client.
@@ -23,6 +24,7 @@ export class ApiIslam {
   readonly tools: ToolsService;
   readonly tafsir: TafsirService;
   readonly warshMushaf: WarshMushafService;
+  readonly hub: IslamicHubService;
 
   constructor(config: ApiIslamConfig = {}) {
     this.config = {
@@ -40,6 +42,7 @@ export class ApiIslam {
     this.tools = new ToolsService(this.config);
     this.tafsir = new TafsirService(this.config);
     this.warshMushaf = new WarshMushafService(this.config);
+    this.hub = new IslamicHubService(this.config);
   }
 }
 
