@@ -322,7 +322,7 @@ def root():
                     <div style="background: rgba(0,0,0,0.3); padding: 16px 20px; border-radius: 12px; border: 1px solid rgba(1, 117, 194, 0.3);">
                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
                             <strong style="color: #38bdf8; font-size: 1.1rem;">💙 Flutter & Dart (pub.dev)</strong>
-                            <span style="font-size: 0.8rem; background: rgba(1,117,194,0.2); color: #38bdf8; padding: 2px 8px; border-radius: 6px;">v1.0.1</span>
+                            <span style="font-size: 0.8rem; background: rgba(1,117,194,0.2); color: #38bdf8; padding: 2px 8px; border-radius: 6px;">v1.4.0</span>
                         </div>
                         <code style="display: block; background: #000; padding: 8px 12px; border-radius: 6px; font-family: monospace; font-size: 0.85rem; color: #a7f3d0; margin-bottom: 10px;">flutter pub add api_islam</code>
                         <a href="https://pub.dev/packages/api_islam" target="_blank" rel="noopener" style="color: #38bdf8; text-decoration: none; font-size: 0.9rem; font-weight: 600;">🔗 صفحة الحزمة على pub.dev &larr;</a>
@@ -330,7 +330,7 @@ def root():
                     <div style="background: rgba(0,0,0,0.3); padding: 16px 20px; border-radius: 12px; border: 1px solid rgba(203, 56, 55, 0.3);">
                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
                             <strong style="color: #fbbf24; font-size: 1.1rem;">💛 Node.js & TypeScript (npm)</strong>
-                            <span style="font-size: 0.8rem; background: rgba(203,56,55,0.2); color: #f87171; padding: 2px 8px; border-radius: 6px;">v1.0.1</span>
+                            <span style="font-size: 0.8rem; background: rgba(203,56,55,0.2); color: #f87171; padding: 2px 8px; border-radius: 6px;">v1.4.0</span>
                         </div>
                         <code style="display: block; background: #000; padding: 8px 12px; border-radius: 6px; font-family: monospace; font-size: 0.85rem; color: #a7f3d0; margin-bottom: 10px;">npm install api-islam</code>
                         <a href="https://www.npmjs.com/package/api-islam" target="_blank" rel="noopener" style="color: #fbbf24; text-decoration: none; font-size: 0.9rem; font-weight: 600;">🔗 صفحة الحزمة على npmjs &larr;</a>
